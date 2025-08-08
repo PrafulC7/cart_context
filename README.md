@@ -1,0 +1,1 @@
+Adding products into the cart with the help of useContext.
